@@ -33,7 +33,7 @@ jobs:
           test -s out/text-lab.html
           ls -lh out/index.html out/text-lab.html
 
-              - name: 准备 SSH 连接
+      - name: 准备 SSH 连接
         env:
           DEPLOY_HOST: ${{ vars.DEPLOY_HOST }}
           SSH_HOST_KEY: ${{ vars.SSH_HOST_KEY }}
