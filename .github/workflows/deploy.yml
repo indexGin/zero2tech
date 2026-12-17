@@ -6,6 +6,11 @@ on:
 
 permissions:
   contents: read
+  
+concurrency:
+  group: textlab-production
+  cancel-in-progress: false
+
 
 jobs:
   publish:
