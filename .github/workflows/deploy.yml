@@ -48,5 +48,5 @@ jobs:
       - name: 上传前端构建产物
         env:
           server: ${{ vars.DEPLOY_USER }}@${{ vars.DEPLOY_HOST }}
-        run: rsync -avz --delete out/ "$server:zero-to-tech/out/"
+        run: rsync -avz --delete out/ "$server:zero2tech/out/"
 
